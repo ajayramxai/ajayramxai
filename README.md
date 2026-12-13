@@ -1,25 +1,36 @@
 ### Hey, I'm Ajay 👋
 
-I run **[AchieverCoach Media](https://achievercoachmedia.com)**, a content growth agency for founders and creators — and I build my own tools on the side, in public.
+I run **[AchieverCoach Media](https://achievercoachmedia.com)**, a content growth agency for founders and creators, and I build my own apps and AI tools on the side, in public.
 
-- 🎮 Building **gamified productivity apps** — turning daily habits into something you actually want to play
-- 🤖 Shipping **AI tools and workflows** I use to run the agency
-- 📱 Next up: **native iPhone + Mac apps**
+- 📱 Just shipped **Grow X**, my first native iPhone app. **Next up: Mac apps.**
+- 🤖 Building **AI workflows with Claude Code** that do real work in the agency, from animated videos to the website
+- 🎮 Making **gamified productivity tools** that turn daily habits into something you actually want to play
+
+---
+
+### ⭐ Grow X: my day, scored
+
+A native iPhone app that scores your day out of 100: Top 3, a desk-clock focus timer with a Dynamic Island countdown,
+a day plan with reminders, streaks, levels and a weekly boss. SwiftUI, widgets, Live Activity, Face ID.
+
+[![Grow X screens](https://raw.githubusercontent.com/ajayramxai/grow-x-app/main/docs/screenshots/overview.jpg)](https://github.com/ajayramxai/grow-x-app)
 
 ---
 
 ### 🛠 What I'm building
 
-| Project | What it is | Try it |
+| Project | What it is | See it |
 |---|---|---|
-| **[Daily Routine](https://github.com/ajayramxai/daily-routine)** | Your day as a boss fight. Finish routine blocks to hit the daily monster, earn XP and ranks, keep streaks, and get nudged by Bolt, a tiny robot coach. | [Live demo](https://ajayramxai.github.io/daily-routine/) |
-| **[75 Hard Tracker](https://github.com/ajayramxai/75-hard-tracker)** | A clean 75 Hard challenge tracker with sign-in and progress synced across devices. | [Live demo](https://ajayramxai.github.io/75-hard-tracker/) |
+| **[Grow X](https://github.com/ajayramxai/grow-x-app)** | Native iPhone app (SwiftUI): daily score, focus mode, widgets, Live Activity, Face ID. | [Code + screens](https://github.com/ajayramxai/grow-x-app) |
+| **[AchieverCoach Media website](https://github.com/ajayramxai/achievercoachmedia-website)** | The live site for my agency: reels, before/after edits, pricing, booking, a free-edit form and a small robot guide. Hand-built static site, no build step. | [Live site](https://achievercoachmedia.com) |
+| **[Different Century animation](https://github.com/ajayramxai/different-century-animation)** | A Claude Code skill + Remotion code that turns a script into a cinematic 2D animated Short: lit characters, camera moves, word-timed captions. | [Skill + code](https://github.com/ajayramxai/different-century-animation) |
+| **[75 Hard Tracker](https://github.com/ajayramxai/75-hard-tracker)** | 75 Hard challenge tracker with Google / magic-link sign-in, cloud sync and offline support. | [Live app](https://ajayramxai.github.io/75-hard-tracker/) |
 
 ---
 
 ### 🧰 Stack
 
-`HTML` · `CSS` · `JavaScript` · `TypeScript` · `Supabase` · `Claude` · `Python` · `Swift (learning)`
+`Swift` · `SwiftUI` · `TypeScript` · `JavaScript` · `HTML/CSS` · `React` · `Remotion` · `Supabase` · `Python` · `Claude Code`
 
 ---
 
