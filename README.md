@@ -23,7 +23,7 @@ a day plan with reminders, streaks, levels and a weekly boss. SwiftUI, widgets, 
 |---|---|---|
 | **[Grow X](https://github.com/ajayramxai/grow-x-app)** | Native iPhone app (SwiftUI): daily score, focus mode, widgets, Live Activity, Face ID. | [Code + screens](https://github.com/ajayramxai/grow-x-app) |
 | **[AchieverCoach Media website](https://github.com/ajayramxai/achievercoachmedia-website)** | The live site for my agency: reels, before/after edits, pricing, booking, a free-edit form and a small robot guide. Hand-built static site, no build step. | [Live site](https://achievercoachmedia.com) |
-| **[Different Century animation](https://github.com/ajayramxai/different-century-animation)** | A Claude Code skill + Remotion code that turns a script into a cinematic 2D animated Short: lit characters, camera moves, word-timed captions. | [Skill + code](https://github.com/ajayramxai/different-century-animation) |
+| **[10X Achievers animation](https://github.com/ajayramxai/10x-achievers-animation)** | The animation style of 10X Achievers, my 80K theme page ([Instagram](https://www.instagram.com/10xachievers/) · [YouTube](https://www.youtube.com/@10xachievers)): a Claude Code skill + Remotion code that turns a script into a cinematic 2D animated Short. | [Skill + code](https://github.com/ajayramxai/10x-achievers-animation) |
 | **[75 Hard Tracker](https://github.com/ajayramxai/75-hard-tracker)** | 75 Hard challenge tracker with Google / magic-link sign-in, cloud sync and offline support. | [Live app](https://ajayramxai.github.io/75-hard-tracker/) |
 
 ---
